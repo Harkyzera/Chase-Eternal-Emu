@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{84015EAB-E818-47DE-8EA5-FFDAEA5BC4D8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>libcomservice</RootNamespace>
+    <AssemblyName>libcomservice</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\Bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MySQL.Data">
+      <HintPath>..\Bin\MySQL.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Zlib, Version=1.9.1.8, Culture=neutral, PublicKeyToken=edbe51ad942a3f5c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\Zlib.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Extra\ReadIniFiles.cs" />
+    <Compile Include="GameInf\Enums.cs" />
+    <Compile Include="GameInf\Package%27sInfo.cs" />
+    <Compile Include="Network\BigEndian.cs" />
+    <Compile Include="Network\Cryptography.cs" />
+    <Compile Include="MySQl\Connection.cs" />
+    <Compile Include="MySQl\Querys.cs" />
+    <Compile Include="Request\Depot\DepotInfo.cs" />
+    <Compile Include="Request\Global\RenewGacha.cs" />
+    <Compile Include="Request\Hero\HeroDungeon.cs" />
+    <Compile Include="Request\Hero\HeroShop.cs" />
+    <Compile Include="Request\Rewards\ExpReward.cs" />
+    <Compile Include="Request\Rewards\GameRewards.cs" />
+    <Compile Include="Request\Manufacture\MANUFACTURES3.cs" />
+    <Compile Include="Request\Server\Calender.cs" />
+    <Compile Include="Request\Tables\Inventory.cs" />
+    <Compile Include="GameInf\Serializables.cs" />
+    <Compile Include="Handlers.cs" />
+    <Compile Include="Network\BufferManager.cs" />
+    <Compile Include="Network\Payload.cs" />
+    <Compile Include="Network\Reader.cs" />
+    <Compile Include="Network\SessionManager.cs" />
+    <Compile Include="Renew\DungeonGameEnd.cs" />
+    <Compile Include="Renew\PVPGameEnd.cs" />
+    <Compile Include="Request\Agit\SystemOfHouse.cs" />
+    <Compile Include="Request\Channel\Calendar.cs" />
+    <Compile Include="Request\Global\Fortification.cs" />
+    <Compile Include="Request\Channel\InventoryManager.cs" />
+    <Compile Include="Request\Global\Letter.cs" />
+    <Compile Include="Request\GameMaster\Commands.cs" />
+    <Compile Include="Request\Player\Account.cs" />
+    <Compile Include="Request\Channel\Channel.cs" />
+    <Compile Include="Request\Player\Character.cs" />
+    <Compile Include="Request\Channel\Chat.cs" />
+    <Compile Include="Request\Global\Couple.cs" />
+    <Compile Include="Network\Crypto_Handle.cs" />
+    <Compile Include="Request\Player\Flags.cs" />
+    <Compile Include="Request\Player\GameStages.cs" />
+    <Compile Include="Request\Player\Guild.cs" />
+    <Compile Include="Request\Player\Pet.cs" />
+    <Compile Include="Request\Global\Quests.cs" />
+    <Compile Include="Request\Relay\Square.cs" />
+    <Compile Include="Request\Room\Dungeon.cs" />
+    <Compile Include="Request\Global\Events.cs" />
+    <Compile Include="Request\Global\Gacha.cs" />
+    <Compile Include="Request\Server\Heart_Beat.cs" />
+    <Compile Include="Log.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Request\Relay\InGame.cs" />
+    <Compile Include="Request\Tables\Lobby.cs" />
+    <Compile Include="Request\Player\Register_Nickname.cs" />
+    <Compile Include="Request\Server\Requests.cs" />
+    <Compile Include="Request\Room\RewardItems.cs" />
+    <Compile Include="Request\Room\RoomManager.cs" />
+    <Compile Include="Request\Room\Rooms.cs" />
+    <Compile Include="Request\Server\Server_List.cs" />
+    <Compile Include="Request\Tables\Shop.cs" />
+    <Compile Include="Request\Player\Skill_Tree.cs" />
+    <Compile Include="Request\Server\Unknown348.cs" />
+    <Compile Include="Request\Player\Verify_Account.cs" />
+    <Compile Include="Network\Sequence.cs" />
+    <Compile Include="GameInf\ServerInfo.cs" />
+    <Compile Include="Network\Writer.cs" />
+    <Compile Include="Network\Server.cs" />
+    <Compile Include="Session.cs" />
+    <Compile Include="Network\ZlibManager.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

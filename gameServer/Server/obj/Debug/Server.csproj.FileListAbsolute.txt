@@ -1,0 +1,5 @@
+E:\nasq\gameServer\gameServer\Server\bin\Debug\libcomservice.dll
+E:\nasq\gameServer\gameServer\Server\bin\Debug\libcomservice.pdb
+E:\nasq\gameServer\gameServer\Server\obj\Debug\Server.csprojResolveAssemblyReference.cache
+E:\nasq\gameServer\gameServer\Server\obj\Debug\libcomservice.dll
+E:\nasq\gameServer\gameServer\Server\obj\Debug\libcomservice.pdb

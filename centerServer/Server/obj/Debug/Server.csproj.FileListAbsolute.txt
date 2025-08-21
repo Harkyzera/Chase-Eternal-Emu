@@ -1,0 +1,6 @@
+E:\nasq\centerServer\Server\bin\Debug\libcomservice.dll
+E:\nasq\centerServer\Server\bin\Debug\libcomservice.pdb
+E:\nasq\centerServer\Server\bin\Debug\Zlib.dll
+E:\nasq\centerServer\Server\obj\Debug\Server.csprojResolveAssemblyReference.cache
+E:\nasq\centerServer\Server\obj\Debug\libcomservice.dll
+E:\nasq\centerServer\Server\obj\Debug\libcomservice.pdb
